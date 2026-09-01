@@ -1,0 +1,45 @@
+/* Fonte padrão para ficar com o visual moderno*/
+* {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.headerContent {
+  display: flex;
+  justify-content: space-between; /* Joga um para cada lado */
+  align-items: center; /* Centraliza verticalmente */
+  width: 70%; /* Ajuste essa largura para casar com a largura dos cards da agenda */
+  margin: 0 auto; /* Centraliza o bloco na tela */
+}
+
+.logo {
+  background-color: #202024; /* Fundo escuro levemente diferente do fundo da página */
+  color: #9f75ff; /* Cor roxa do texto */
+  font-size: 14px;
+  font-weight: 700;
+  padding: 16px 24px;
+  border-radius: 0 0 12px 0; /* Arredondamento apenas no canto inferior direito para colar no topo/esquerda */
+  margin: 0 0 48px 0;
+  display: flex;
+  align-items: center;
+}
+
+.titleWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.headerTitle {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px 0; /* O zero na esquerda garante que ele não descole do canto */
+}
+
+.headerSubtitle {
+  color: #8D8D99;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+}

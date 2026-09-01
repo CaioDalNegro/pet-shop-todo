@@ -1,0 +1,11 @@
+.scheduleContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* Este é o segredo para o espaçamento igual entre os 3 cartões */
+  width: 100%;
+  
+  /* Usando o mesmo alinhamento de 15% que colocamos no Header para tudo ficar na mesma linha imaginária */
+  padding: 0 15%; 
+  box-sizing: border-box;
+  margin-top: 32px; /* Dá um respiro entre o cabeçalho e a agenda */
+}

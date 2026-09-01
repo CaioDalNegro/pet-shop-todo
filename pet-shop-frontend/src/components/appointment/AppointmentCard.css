@@ -1,0 +1,44 @@
+/* Estilização da linha de agendamento */
+.appointmentRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.time {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 60px;
+}
+
+.names {
+  color: #8D8D99;
+  font-size: 14px;
+  flex: 1; /* Ocupa o espaço restante */
+}
+
+.names strong {
+  color: #FFFFFF;
+}
+
+.service {
+  color: #8D8D99;
+  font-size: 14px;
+  flex: 1;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #8D8D99;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: right;
+  transition: color 0.2s;
+}
+
+.removeBtn:hover {
+  color: #FF6B6B; /* Dá um feedback visual vermelho ao passar o mouse */
+}

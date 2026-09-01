@@ -1,0 +1,29 @@
+.dateInput {
+  background-color: transparent; /* Fundo transparente ou use #202024 */
+  border: 1px solid #323238; /* Cor da borda sutil */
+  color: #E1E1E6; /* Cor do texto (data) */
+  padding: 10px 16px;
+  border-radius: 8px; /* Arredondamento das bordas */
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+  
+  /* Essa propriedade é mágica: força o calendário nativo a abrir no modo escuro! */
+  color-scheme: dark; 
+}
+
+/* Efeito de foco ao clicar */
+.dateInput:focus {
+  border-color: #9f75ff; /* Fica roxo ao focar */
+}
+
+/* Estilizando levemente o ícone de calendário padrão do navegador */
+.dateInput::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.dateInput::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}

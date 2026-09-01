@@ -1,0 +1,36 @@
+.periodCard {
+  background-color: #202024;
+  border-radius: 12px;
+  padding: 24px 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.periodHeader {
+  display: flex; /* Coloca os itens na mesma linha */
+  justify-content: space-between; /* A MÁGICA: Empurra o primeiro item pra esquerda e o último pra direita */
+  align-items: center; /* Garante que os textos fiquem perfeitamente alinhados pelo meio verticalmente */
+  
+  /* Mantendo o estilo do seu design: */
+  border-bottom: 1px solid #323238; /* Linha de baixo */
+  padding-bottom: 16px; 
+  margin-bottom: 16px;
+}
+
+.periodTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Espaço entre o ícone e o texto */
+}
+
+.periodTitle h3 {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.periodHours {
+  color: #8D8D99;
+  font-size: 14px;
+}
