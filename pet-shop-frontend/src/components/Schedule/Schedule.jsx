@@ -2,21 +2,9 @@
 import { useState } from 'react';
 import SchedulePeriod from '../schedule/SchedulePeriod';
 import './Schedule.css';
-import initialAppointments from '../../data/appointments'; // Importamos os dados aqui!
 
 // Declara a função do componente 'Schedule'.
-function Schedule() {
-
-  // Cria um estado para armazenar os agendamentos, inicializando com os dados de 'initialAppointments'.
-  const [appointments, setAppointments] = useState(initialAppointments);
-
-  // Função para remover um agendamento com base na hora.
-  const removeAppointment = (timeToRemove) => {
-    // Filtra a lista, mantendo apenas os agendamentos que têm a hora diferente da que queremos remover
-    const updatedList = appointments.filter((app) => app.time !== timeToRemove);
-    setAppointments(updatedList); // Atualiza a tela!
-  };
-
+function Schedule({ appointments, removeAppointment }) {
   return (
     // Cria uma div para agrupar os três períodos.
     <div className="scheduleContainer">

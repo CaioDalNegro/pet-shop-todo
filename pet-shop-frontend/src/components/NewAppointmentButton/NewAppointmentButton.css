@@ -1,0 +1,21 @@
+.btn-novo-agendamento {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000; /* Garante que ele fique por cima dos outros elementos */
+  
+  background-color: #8c7ae6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 28px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(140, 122, 230, 0.5);
+  transition: background-color 0.2s ease;
+}
+
+.btn-novo-agendamento:hover {
+  background-color: #7158e2;
+}

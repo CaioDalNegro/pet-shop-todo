@@ -1,7 +1,7 @@
 import "./Header.css";
 import DateSelector from "../dateSelector/DateSelector.jsx";
 
-function Header() {
+function Header({ date, setDate }) {
   return (
     <header className="headerContainer">
       <h1 className="logo">MUNDO PET</h1>
@@ -15,7 +15,7 @@ function Header() {
           </p>
         </div>
         
-        <DateSelector />
+        <DateSelector date={date} setDate={setDate} />
       </div>
     </header>
   );

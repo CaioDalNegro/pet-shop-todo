@@ -1,10 +1,9 @@
 import { useState } from "react";
 import "./DateSelector.css";
 
-function DateSelector() {
-  const [date, setDate] = useState("2024-01-10");
-
-  return (
+// Componente DateSelector para selecionar a data
+function DateSelector({ date, setDate }) {
+return (
     <input
       type="date"
       className="dateInput"
