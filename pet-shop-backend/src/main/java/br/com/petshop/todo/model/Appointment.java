@@ -3,7 +3,10 @@ package br.com.petshop.todo.model;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
+import jakarta.persistence.Id;
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -15,7 +18,10 @@ import lombok.NoArgsConstructor;
 public class Appointment {
 
     // Atributos da classe--------------------->
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id; // Identificador único do agendamento
+
     private String tutor; // Nome do tutor do pet
     private String pet; // Nome do pet
     private String telephone; // Número de telefone do tutor
