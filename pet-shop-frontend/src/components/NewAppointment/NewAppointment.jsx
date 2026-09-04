@@ -40,7 +40,7 @@ export default function NewAppointment({ onAdd }) {
     setTutor("");
     setPhone("");
     setService("");
-    setDate(() => new Date());
+    setDate("");
     setTime("");
   };
 

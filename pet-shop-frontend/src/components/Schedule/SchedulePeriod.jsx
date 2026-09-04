@@ -50,7 +50,7 @@ function SchedulePeriod({ period, hours, appointments, removeAppointment }) {
       {/* Renderiza os agendamentos filtrados com base no período selecionado */}
       {filteredAppointments.map((appointment) => (
         <AppointmentCard 
-          key={appointment.time} 
+          key={appointment.id} 
           appointment={appointment} 
           removeAppointment={removeAppointment} // Passa a função removeAppointment como prop para o componente AppointmentCard
         />

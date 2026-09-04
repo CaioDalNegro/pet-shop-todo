@@ -8,7 +8,7 @@ function AppointmentCard({appointment, removeAppointment}) {
       <span className="time">{appointment.time}</span>
       <span className="names"><strong>{appointment.pet}</strong> / {appointment.tutor}</span>
       <span className="service">{appointment.service}</span>
-      <button className="removeBtn" onClick={() => removeAppointment(appointment.time)}>Remover agendamento</button>
+      <button className="removeBtn" onClick={() => removeAppointment(appointment.id)}>Remover agendamento</button>
     </div>
   );
 }
