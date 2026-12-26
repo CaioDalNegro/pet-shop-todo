@@ -2,7 +2,7 @@
 
 Sistema web responsivo para gerenciamento de agendamentos de um Pet Shop.
 
-Projeto desenvolvido para praticar **React.js, JavaScript, componentização e gerenciamento de estado**, tendo como referência o desafio de Agendamento de Pet Shop da Rocketseat.
+Projeto desenvolvido para praticar **React.js e Spring Boot**, com um frontend que consome uma API REST, tendo como referência o desafio de Agendamento de Pet Shop da Rocketseat.
 
 ## 🚀 Funcionalidades
 
@@ -20,19 +20,29 @@ Projeto desenvolvido para praticar **React.js, JavaScript, componentização e g
 
 ## 🛠️ Tecnologias
 
+**Frontend**
+
 * JavaScript
 * React.js
 * Vite
-* HTML5
-* CSS3
-* Node.js
-* NPM
+* HTML5 e CSS3
+
+**Backend**
+
+* Java 25
+* Spring Boot 4
+* Spring Data JPA
+* Banco de dados H2
+* Swagger/OpenAPI (springdoc)
 
 ## 📚 Conceitos praticados
 
 * Componentização
 * Props
-* `useState`
+* `useState` e `useEffect`
+* Consumo de API com `fetch`
+* API REST e CORS
+* Persistência com JPA
 * Eventos
 * Formulários
 * Renderização de listas
@@ -46,80 +56,86 @@ Projeto desenvolvido para praticar **React.js, JavaScript, componentização e g
 ## 📂 Estrutura
 
 ```text
-src/
-├── components/
-│   ├── header/
-│   │   ├── Header.jsx
-│   │   └── Header.css
-│   │
-│   ├── dateSelector/
-│   │   ├── DateSelector.jsx
-│   │   └── DateSelector.css
-│   │
-│   └── appointment/
-│       ├── AppointmentCard.jsx
-│       └── AppointmentCard.css
+pet-shop-todo/
+├── pet-shop-frontend/          # React + Vite
+│   └── src/
+│       ├── components/
+│       │   ├── appointment/
+│       │   ├── DateSelector/
+│       │   ├── header/
+│       │   ├── NewAppointment/
+│       │   ├── NewAppointmentButton/
+│       │   └── Schedule/
+│       ├── App.jsx
+│       └── main.jsx
 │
-├── App.jsx
-├── App.css
-└── main.jsx
+└── pet-shop-backend/           # Java + Spring Boot
+    └── src/main/java/br/com/petshop/todo/
+        ├── config/             # Configuração do Swagger
+        ├── controller/         # Endpoints da API
+        ├── model/              # Entidade Appointment
+        └── repository/         # Acesso ao banco com JPA
 ```
 
-A estrutura pode mudar conforme o projeto evolui.
+## 🔗 API
 
-## 🔄 Próximos passos
+| Método | Rota | Descrição |
+| --- | --- | --- |
+| GET | `/appointments` | Lista todos os agendamentos |
+| POST | `/appointments` | Cria um agendamento |
+| DELETE | `/appointments/{id}` | Remove um agendamento |
 
-Atualmente o projeto utiliza dados locais. O próximo objetivo é criar um backend utilizando **Java + Spring Boot + PostgreSQL**.
+Com o backend rodando, a documentação fica em:
+
+* Swagger UI: http://localhost:8081/swagger-ui.html
+* OpenAPI (JSON): http://localhost:8081/v3/api-docs
+
+## ▶️ Como executar
+
+Pré-requisitos: **Java 25** e **Node.js 22.12 ou superior**.
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/CaioDalNegro/pet-shop-todo.git
+cd pet-shop-todo
+```
 
 ### Backend
 
-* [ ] API REST
-* [ ] Spring Boot
-* [ ] Spring Data JPA
+```bash
+cd pet-shop-backend
+./mvnw spring-boot:run
+```
+
+No Windows, use `.\mvnw.cmd spring-boot:run`. A API sobe em http://localhost:8081 e o banco H2 é criado automaticamente em um arquivo local.
+
+### Frontend
+
+Em outro terminal, a partir da raiz do projeto:
+
+```bash
+cd pet-shop-frontend
+npm install
+npm run dev
+```
+
+Depois, acesse http://localhost:5173.
+
+## 🔄 Próximos passos
+
+* [x] API REST com Spring Boot
+* [x] Persistência dos agendamentos com Spring Data JPA
+* [x] Documentação com Swagger/OpenAPI
 * [ ] PostgreSQL
-* [ ] Cadastro de pets
-* [ ] Cadastro de tutores
-* [ ] Cadastro de serviços
-* [ ] Persistência dos agendamentos
-
-### Futuras funcionalidades
-
-* [ ] Login e cadastro
-* [ ] Autenticação com JWT
+* [ ] Cadastro de pets, tutores e serviços
+* [ ] Login e autenticação com JWT
 * [ ] Histórico de atendimentos
 * [ ] Dashboard administrativo
 * [ ] Notificações
 * [ ] Integração com WhatsApp
 * [ ] Testes automatizados
 * [ ] Deploy
-
-## ▶️ Como executar
-
-Clone o repositório:
-
-```bash
-git clone <URL_DO_REPOSITORIO>
-```
-
-Entre na pasta:
-
-```bash
-cd pet-shop-frontend
-```
-
-Instale as dependências:
-
-```bash
-npm install
-```
-
-Execute o projeto:
-
-```bash
-npm run dev
-```
-
-Depois, acesse a URL exibida pelo Vite.
 
 ## 🎓 Referência
 

@@ -1,5 +1,5 @@
 import "./Header.css";
-import DateSelector from "../dateSelector/DateSelector.jsx";
+import DateSelector from "../DateSelector/DateSelector.jsx";
 
 function Header({ date, setDate }) {
   return (

@@ -1,6 +1,6 @@
 
 import { useState } from 'react';
-import SchedulePeriod from '../schedule/SchedulePeriod';
+import SchedulePeriod from './SchedulePeriod';
 import './Schedule.css';
 
 // Declara a função do componente 'Schedule'.

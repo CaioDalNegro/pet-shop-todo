@@ -1,0 +1,3 @@
+# Banco H2 local
+*.mv.db
+*.trace.db

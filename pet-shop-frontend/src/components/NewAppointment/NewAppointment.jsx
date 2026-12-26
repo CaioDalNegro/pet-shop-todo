@@ -19,7 +19,7 @@ export default function NewAppointment({ onAdd }) {
     const newAppointment = {
       pet: pet,
       tutor: tutor,
-      phone: phone,
+      telephone: phone, // Mesmo nome do campo no backend
       service: service,
       date: date,
       time: time
@@ -35,13 +35,8 @@ export default function NewAppointment({ onAdd }) {
     // Aqui você pode adicionar a lógica para salvar o agendamento, como enviar para uma API ou armazenar localmente
     console.log("Objeto pronto para ser salvo:", newAppointment);
 
-    // Limpa os campos do formulário após o envio
-    setPet("");
-    setTutor("");
-    setPhone("");
-    setService("");
-    setDate("");
-    setTime("");
+    // Não limpa os campos aqui: se o envio falhar, os dados continuam no formulário.
+    // Se der certo, o formulário é fechado e começa vazio na próxima abertura.
   };
 
   return (
